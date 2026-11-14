@@ -11,6 +11,7 @@ import StudioPage from './pages/StudioPage.jsx';
 import ServicesPage from './pages/ServicesPage.jsx';
 import WorkPage from './pages/WorkPage.jsx';
 import JournalPage from './pages/JournalPage.jsx';
+import CookieBanner from './components/CookieBanner.jsx';
 
 // Helper to determine if the current route has a dark or light hero section
 function HeaderThemeController() {
@@ -48,6 +49,7 @@ export default function App() {
 
         <Footer />
         <FloatingWhatsApp />
+        <CookieBanner />
 
         <ProjectInquiryModal 
           isOpen={isModalOpen} 
