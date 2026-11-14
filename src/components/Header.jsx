@@ -91,7 +91,7 @@ export default function Header({ onOpenModal, isDark = true }) {
 
             {/* 2. Full-Screen Mobile Drawer Menu (Always dark themed for luxury contrast) */}
             <div
-                className={`fixed inset-0 bg-[#242D26] z-40 flex flex-col justify-between px-8 pt-32 pb-16 transition-all duration-500 ease-in-out md:hidden ${
+                className={`fixed inset-0 bg-[#242D26] z-40 flex flex-col justify-between px-8 pt-32 pb-16 transition-all duration-500 ease-in-out lg:hidden ${
                 isMenuOpen
                     ? 'opacity-100 pointer-events-auto translate-y-0'
                     : 'opacity-0 pointer-events-none -translate-y-4'
