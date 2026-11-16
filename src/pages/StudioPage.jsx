@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import SEO from '../components/SEO.jsx';
 
 const GUIDING_PRINCIPLES = [
   {
@@ -53,7 +54,7 @@ export default function StudioPage({ onOpenModal }) {
                 transition={{ duration: 0.6 }}
                 className="text-[10px] sm:text-xs font-mono tracking-[0.25em] text-stone-600 uppercase block mb-8"
               >
-                THE STUDIO &nbsp;·&nbsp; NEW YORK
+                THE STUDIO &nbsp;·&nbsp; NAIROBI, KENYA
               </motion.span>
 
               <motion.h1
@@ -80,6 +81,8 @@ export default function StudioPage({ onOpenModal }) {
                 <img
                   src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1000"
                   alt="Minimalist Architectural Scale Model"
+                  loading='lazy'
+                  decoding='async'
                   className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-1000 ease-out"
                 />
               </motion.div>
@@ -180,6 +183,8 @@ export default function StudioPage({ onOpenModal }) {
                 <img
                   src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=80&w=1100"
                   alt="Tactile Material Samples and Architectural Stone"
+                  loading='lazy'
+                  decoding='async'
                   className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-1000 ease-out"
                 />
               </div>
@@ -201,6 +206,8 @@ export default function StudioPage({ onOpenModal }) {
                 <img
                   src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&q=80&w=900"
                   alt="Plaster Archway Interior Study"
+                  loading='lazy'
+                  decoding='async'
                   className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-1000 ease-out"
                 />
               </div>
@@ -357,7 +364,11 @@ export default function StudioPage({ onOpenModal }) {
 
         </div>
       </section>
-
+      <SEO 
+        title="The Studio | Velcron Design — Nairobi Architects & Designers"
+        description="Discover Velcron Design. A dedicated Nairobi-based practice of architects, interior designers, and creative thinkers crafting thoughtful environments across Kenya."
+        path='/studio'
+      />
     </div>
   );
 }

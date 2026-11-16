@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { ArrowUpRight, ArrowRight } from 'lucide-react';
 import RevealOnScroll from '../components/RevealOnScroll.jsx';
 import ProjectDetailModal from '../components/ProjectDetailModal.jsx';
+import SEO from '../components/SEO.jsx';
 
 
 export default function LandingPage({ onOpenModal }) {
@@ -138,7 +139,9 @@ export default function LandingPage({ onOpenModal }) {
         <div className="absolute inset-0 z-0">
           <img 
             src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=80&w=2000" 
-            alt="Minimalist Living Room Interior" 
+            alt="Minimalist Living Room Interior"
+            loading='eager'
+            decoding='async' 
             className="w-full h-full object-cover object-center scale-105"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-stone-950/80 via-stone-950/40 to-transparent"></div>
@@ -244,6 +247,8 @@ export default function LandingPage({ onOpenModal }) {
             <img
               src={services[activeService].image}
               alt={services[activeService].title}
+              loading='lazy'
+              decoding='async'
               className="w-full h-full object-cover transition-opacity duration-500"
             />
             <span className="absolute bottom-4 left-4 text-xs font-mono text-stone-300 bg-black/40 backdrop-blur-md px-2 py-1 rounded">
@@ -335,6 +340,8 @@ export default function LandingPage({ onOpenModal }) {
                   <img 
                     src={project.image} 
                     alt={project.title} 
+                    loading='lazy'
+                    decoding='async'
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   />
                   <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
@@ -372,6 +379,8 @@ export default function LandingPage({ onOpenModal }) {
               <img
                 src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=1200"
                 alt="Minimalist Living Room Interior"
+                loading='lazy'
+                decoding='async'
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -437,6 +446,12 @@ export default function LandingPage({ onOpenModal }) {
         onClose={() => setSelectedProject(null)}
         onInquire={onOpenModal}
       />
+      <SEO
+        title="Velcron Design | Architecture & Interior Design Studio Nairobi Kenya"
+        description="Velcron Design is an independent architecture and interior design studio based in Nairobi, Kenya. We create refined, deeply personal spaces shaped by people, place, and craft."
+        path="/"
+      />
+
     </>
   );
 }

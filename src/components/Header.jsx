@@ -32,6 +32,8 @@ export default function Header({ onOpenModal, isDark = true }) {
                         className={`h-12 w-auto object-contain transition-all duration-500 ${
                             isDark ? 'mix-blend-screen' : 'brightness-0 contrast-200'
                         }`}
+                        loading='lazy'
+                        decoding='async'
                     />
                 </NavLink>
 

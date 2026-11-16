@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import SEO from '../components/SEO.jsx';
 
 const SERVICES_DATA = [
   {
@@ -175,6 +176,8 @@ export default function ServicesPage({ onOpenModal }) {
                             <img
                               src={service.image}
                               alt={service.title}
+                              loading='lazy'
+                              decoding='async'
                               className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-1000"
                             />
                           </div>
@@ -322,7 +325,11 @@ export default function ServicesPage({ onOpenModal }) {
 
         </div>
       </section>
-
+      <SEO
+        title="Architectural & Interior Design Services in Kenya | Velcron Design"
+        description="Explore our comprehensive services across residential architecture, luxury interior design, joinery curation, and creative direction in Nairobi and East Africa."
+        path="/services"
+      />
     </div>
   );
 }

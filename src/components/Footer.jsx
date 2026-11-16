@@ -17,7 +17,7 @@ export default function Footer() {
           
           {/* Brand Logo & Mark */}
           <div className="md:col-span-5 flex items-center gap-3">
-            <img src={footerlogo} alt="Velcron Design" className='h-12 w-auto object-contain mix-blend-screen' />
+            <img src={footerlogo} alt="Velcron Design" className='h-12 w-auto object-contain mix-blend-screen' loading='lazy' decoding='async' />
           </div>
 
           {/* Visit / Address Column */}

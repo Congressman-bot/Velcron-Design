@@ -87,6 +87,8 @@ export default function ProjectDetailModal({ project, onClose, onInquire }) {
                 exit={{ opacity: 0 }}
                 transition={{ duration: 0.5, ease: 'easeOut' }}
                 className="w-full h-full object-cover object-center"
+                loading='lazy'
+                decoding='async'
               />
             </AnimatePresence>
 
