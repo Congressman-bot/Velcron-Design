@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import SEO from '../components/Seo';
+import SEO from '../components/SEO.jsx';
 
 const SERVICES_DATA = [
   {

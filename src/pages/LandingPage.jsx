@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { ArrowUpRight, ArrowRight } from 'lucide-react';
 import RevealOnScroll from '../components/RevealOnScroll.jsx';
 import ProjectDetailModal from '../components/ProjectDetailModal.jsx';
-import SEO from '../components/Seo.jsx';
+import SEO from '../components/SEO.jsx';
 
 
 export default function LandingPage({ onOpenModal }) {
