@@ -6,7 +6,7 @@ const PROJECTS_DATA = [
   {
     id: 'casa-arco',
     title: 'Casa Arco',
-    location: 'AUSTIN, TEXAS',
+    location: 'KILIMANI, NAIROBI',
     category: 'RESIDENTIAL',
     year: '2025',
     description:
@@ -22,7 +22,7 @@ const PROJECTS_DATA = [
   {
     id: 'no-17',
     title: 'No. 17',
-    location: 'BROOKLYN, NEW YORK',
+    location: 'JUJA, KIAMBU',
     category: 'INTERIOR',
     year: '2024',
     description:
@@ -38,7 +38,7 @@ const PROJECTS_DATA = [
   {
     id: 'aster-house',
     title: 'Aster House',
-    location: 'MALIBU, CALIFORNIA',
+    location: 'KISUMU, KISUMU',
     category: 'ARCHITECTURE',
     year: '2025',
     description:
@@ -53,7 +53,7 @@ const PROJECTS_DATA = [
   {
     id: 'onda',
     title: 'Onda',
-    location: 'LOS ANGELES, CALIFORNIA',
+    location: 'EASTLANDS, NAIROBI',
     category: 'HOSPITALITY',
     year: '2024',
     description:
@@ -68,7 +68,7 @@ const PROJECTS_DATA = [
   {
     id: 'mercer-loft',
     title: 'Mercer Loft',
-    location: 'NEW YORK, NEW YORK',
+    location: 'NAKURU, NAKURU',
     category: 'INTERIOR',
     year: '2024',
     description:
@@ -83,7 +83,7 @@ const PROJECTS_DATA = [
   {
     id: 'clay-house',
     title: 'Clay House',
-    location: 'SANTA FE, NEW MEXICO',
+    location: 'KIKUYU, KIAMBU',
     category: 'ARCHITECTURE',
     year: '2023',
     description:
@@ -186,6 +186,8 @@ export default function WorkPage({ onOpenModal }) {
                     <img
                       src={project.image}
                       alt={project.title}
+                      loading='lazy'
+                      decoding='async'
                       className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-1000 ease-out"
                     />
                     
@@ -264,6 +266,11 @@ export default function WorkPage({ onOpenModal }) {
         project={selectedProject}
         onClose={() => setSelectedProject(null)}
         onInquire={onOpenModal}
+      />
+      <SEO
+        title="Selected Work | Velcron Design — Architecture & Interiors"
+        description="Explore residential, interior, and hospitality architecture projects by Velcron Design from 2023 to 2025."
+        path="/work"
       />
     </div>
   );

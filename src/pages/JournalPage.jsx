@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
+import SEO from '../components/Seo';
 
 const JOURNAL_ARTICLES = [
   {
@@ -116,6 +117,8 @@ export default function JournalPage({ onOpenModal }) {
                       src={article.image}
                       alt={article.title}
                       className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-1000 ease-out"
+                      loading='lazy'
+                      decoding='async'
                     />
                     {/* Index Number Overlay */}
                     <span className="absolute bottom-4 left-4 text-xs font-serif italic text-white bg-black/40 backdrop-blur-xs px-2.5 py-1">
@@ -238,7 +241,11 @@ export default function JournalPage({ onOpenModal }) {
 
         </div>
       </section>
-
+      <SEO
+        title="Journal & Design Process | Velcron Design Nairobi"
+        description="Read our latest design essays, material studies, architectural explorations, and behind-the-scenes insights from our studio in Nairobi."
+        path='/journal'
+      />
     </div>
   );
 }
