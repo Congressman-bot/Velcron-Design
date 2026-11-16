@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import ProjectDetailModal from '../components/ProjectDetailModal.jsx';
+import SEO from '../components/Seo.jsx';
 
 const PROJECTS_DATA = [
   {
